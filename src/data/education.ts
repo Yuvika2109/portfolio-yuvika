@@ -4,7 +4,7 @@ export const educationList = [
     institution: "SRM Institute of Science and Technology ,Kattankulathur",
     period: "Jun 2023 – May 2027",
     location: "Kattankulathur, Tamil Nadu",
-    score: "CGPA: 9.86 / 10",
+    score: "CGPA: 9.88 / 10",
     coursework: ["Data Structures and Algorithms", "Database Management Systems", "Machine Learning", "Probability and Queuing Theory", "Operating Systems", "Computer Networks", "Software Engineering", "Artificial Intelligence", "Computer Architecture", "Compiler Design",],
   },
   {

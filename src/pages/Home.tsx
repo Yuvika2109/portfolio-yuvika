@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { useEffect, useState, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import { homeData } from "../data/home";
-import { SiPython, SiTensorflow, SiPytorch, SiScikitlearn, SiReact, SiNextdotjs, SiFastapi, SiPostgresql, SiMongodb, SiDocker, SiJavascript, SiTypescript } from "react-icons/si";
+import { SiPython, SiTensorflow, SiPytorch, SiScikitlearn, SiReact, SiAngular, SiNextdotjs, SiFastapi, SiPostgresql, SiMongodb, SiDocker, SiJavascript, SiTypescript } from "react-icons/si";
 
 interface Props { setPage: (p: string) => void; }
 const MBox = motion(Box);
@@ -15,6 +15,7 @@ const techStack = [
   { Icon: SiPytorch, color: "#EE4C2C", label: "PyTorch" },
   { Icon: SiScikitlearn, color: "#F7931E", label: "Scikit-learn" },
   { Icon: SiReact, color: "#61DAFB", label: "React" },
+  { Icon: SiAngular, color: "#DD0031", label: "Angular" },
   { Icon: SiNextdotjs, color: "#ffffff", label: "Next.js" },
   { Icon: SiFastapi, color: "#009688", label: "FastAPI" },
   { Icon: SiPostgresql, color: "#4169E1", label: "PostgreSQL" },

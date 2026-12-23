@@ -22,14 +22,14 @@ const Publications = ({ setPage }: Props) => {
               <Badge bg="transparent" border="1px solid #0BCEAF" color="#0BCEAF" borderRadius="full" px={2} fontSize="11px" textTransform="none">{p.date}</Badge>
             </HStack>
             <HStack spacing={2} mt={1}><Text color="#D4D4D4">-</Text><Text color="#569CD6" fontWeight="700">Publisher:</Text><Text color="gray.300">{p.venue}</Text></HStack>
-            <HStack spacing={2} flexWrap="wrap"><Text color="#D4D4D4">-</Text><Text color="#569CD6" fontWeight="700">Book:</Text><Text color="gray.300" wordBreak="break-word">"{p.book}"</Text></HStack>
+            <HStack spacing={2} flexWrap="wrap"><Text color="#D4D4D4">-</Text><Text color="#569CD6" fontWeight="700">{p.type === "Conference Paper" ? "Conference:" : "Book:"}</Text><Text color="gray.300" wordBreak="break-word">"{p.book}"</Text></HStack>
             <Text pl={4} color="#CE9178" mt={1} wordBreak="break-word">{p.description}</Text>
-            <Link href={p.doiUrl} isExternal _hover={{ textDecoration: "none" }} mt={2} display="inline-block">
+            {p.doiUrl && <Link href={p.doiUrl} isExternal _hover={{ textDecoration: "none" }} mt={2} display="inline-block">
               <Button size="xs" bg="transparent" border="1px solid #0BCEAF" color="#0BCEAF" borderRadius="md"
                 _hover={{ bg: "rgba(11,206,175,0.15)" }} leftIcon={<VscLinkExternal />} fontFamily="'Fira Code',monospace" fontSize="11px">
                 View Publication
               </Button>
-            </Link>
+            </Link>}
           </Box>
         ))}
         <Divider borderColor="#3c3c3c"/><Box h={2}/>

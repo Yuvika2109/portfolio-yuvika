@@ -14,7 +14,7 @@ export const homeData = {
   ],
   education: [
     { Icon: FaUniversity, Label: "SRM Institute of Science and Technology", Link: "https://www.srmist.edu.in/" },
-    { Icon: FaGraduationCap, Label: "B.Tech CSE — CGPA: 9.86/10", Link: "" },
+    { Icon: FaGraduationCap, Label: "B.Tech CSE — CGPA: 9.88/10", Link: "" },
   ],
   social: [
     { Icon: FaGithub, Label: "GitHub", Link: "https://github.com/Yuvika2109" },

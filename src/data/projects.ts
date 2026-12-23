@@ -1,5 +1,13 @@
 export const projects = [
   {
+    Title: "VoltNexus – EV Battery Health Monitoring", Date: "Oct 2026 – Dec 2026",
+    Image: "/assets/project-voltnexus.webp",
+    Description: "Battery health and remaining-life prediction on 253 lithium-ion cells from 4 public datasets, reducing health estimation error by 64% over a cycle-number LSTM baseline on unseen NASA batteries. Autoencoder detects simulated current-sensor faults, with an interactive dashboard showing live results.",
+    Technologies: ["React", "FastAPI", "Python", "PyTorch", "Scikit-learn"],
+    Source: "https://github.com/Yuvika2109/VoltNexus",
+    Demo: "",
+  },
+  {
     Title: "Employee Onboarding Coordination System", Date: "Apr 2026 – May 2026",
     Image: "/assets/servicenow.webp",
     Description: "Automated cross-department onboarding workflows (HR, IT, Security, Facilities, Training) via a unified Service Catalog intake. Configurable role-template engine with Flow Designer, Business Rules, SLA Management, Notifications, and 5 custom tables extending the Task model for auto task generation, routing, tracking, and audit logging. Fully scoped app with Service Portal integration and ATF testing.",
@@ -10,7 +18,7 @@ export const projects = [
   {
     Title: "Methane Detection from Indian Coal Mines", Date: "Dec 2025 – Mar 2026",
     Image: "/assets/project-methane.webp",
-    Description: "Satellite-based methane monitoring for 8 mines. R²=0.977, 91.7% accuracy, 94.1% F1-score. Multi-satellite data (Sentinel-2 + TROPOMI) with literature-backed emission factors.",
+    Description: "Satellite-based methane monitoring for 8 mines. R²=0.977, 91.7% accuracy, 94.1% F1-score. Multi-satellite data (Sentinel-2 + TROPOMI) with literature-backed emission factors. Predicted emissions of 360.8 Gg CH₄/year; published with IEEE.",
     Technologies: ["Python", "Scikit-learn", "Google Earth Engine", "Rasterio", "Streamlit"],
     Source: "https://github.com/Yuvika2109/CoalMeth",
     Demo: "",
