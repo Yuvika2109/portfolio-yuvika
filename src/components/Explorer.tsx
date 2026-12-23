@@ -56,10 +56,6 @@ const Explorer = ({ selectedPage, onSelectPage }: Props) => {
             <Text fontSize="11px" color="white" fontWeight="700">GH</Text>
             <Text fontSize="13px" color="#cccccc">GitHub</Text>
           </HStack>
-          <HStack px={4} pl={7} py="3px" spacing={2} cursor="pointer" _hover={{bg:"#2A2D2E"}} onClick={() => window.open("https://leetcode.com/u/yuvika_21","_blank")}>
-            <Text fontSize="11px" color="#FFA116" fontWeight="700">LC</Text>
-            <Text fontSize="13px" color="#cccccc">LeetCode</Text>
-          </HStack>
           <HStack px={4} pl={7} py="3px" spacing={2} cursor="pointer" _hover={{bg:"#2A2D2E"}} onClick={() => window.open("mailto:yuvikamehta.2109@gmail.com")}>
             <Text fontSize="11px" color="#ea4335" fontWeight="700">@</Text>
             <Text fontSize="13px" color="#cccccc">Email</Text>
